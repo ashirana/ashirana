@@ -69,7 +69,7 @@ Location:
 |----------|-------------|
 | **[🚀 Real-Time E-commerce Analytics Platform](https://github.com/ashirana/realtime-ecommerce-analytics-platform)** | Real-time analytics platform built using Apache Kafka, Spark Structured Streaming, PostgreSQL and Docker. |
 | **[⚡ Airflow Incremental ETL Pipeline](https://github.com/ashirana/airflow_s3_incremental_pipeline)** | Production-style ETL workflow using Apache Airflow, Docker and PostgreSQL with incremental loading. |
-| **[🤖 Real-Time E-commerce Anomaly Detection](https://github.com/ashirana/realtime-ecommerce-anomaly-detection)** | Streaming anomaly detection using Spark ML and feature engineering. |
+| **[🤖 Real-Time E-commerce Anomaly Detection](https://github.com/ashirana/MSc_Research_Project)** | Streaming anomaly detection using Spark ML and feature engineering. |
 | **[📊 Kafka Streaming Data Pipeline](https://github.com/ashirana/kafka-streaming-data)** | Event-driven Producer → Kafka → Consumer → PostgreSQL pipeline built with Python. |
 
 ---
@@ -181,6 +181,7 @@ Location:
 
 - 📧 **Email:** ashish.01.rana@gmail.com
 - 🤝 **Handshake:** https://app.joinhandshake.com/profiles/73xvpc
+- 🧠 **DataDriven:** https://datadriven.io/u/ashish_rana
 
 ---
 
